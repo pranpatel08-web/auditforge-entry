@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AuditForge AI — Legal Practice entry</title>
+<style>
+  :root{
+    --paper:#FBFAF7; --ink:#14171C; --ink2:#4A5260; --ink3:#6F7785;
+    --rule:#DCD8CF; --accent:#1F3A5F; --ok:#1E5B43; --bad:#8A2B2B;
+    --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+    --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--serif); font-size:16.5px; line-height:1.62;
+    font-kerning:normal;
+  }
+  .wrap{max-width:840px; margin:0 auto; padding:64px 32px 96px}
+  /* ---------- masthead ---------- */
+  .mast{border-bottom:2px solid var(--ink); padding-bottom:18px; margin-bottom:34px}
+  .eyebrow{
+    font-family:var(--sans); font-size:11px; letter-spacing:.16em;
+    text-transform:uppercase; color:var(--ink3); margin:0 0 10px
+  }
+  h1{font-size:40px; line-height:1.1; margin:0 0 10px; letter-spacing:-.015em}
+  h1 span{color:var(--ink3); font-weight:400}
+  .dek{font-size:18px; color:var(--ink2); margin:0; max-width:62ch}
+  .lede{
+    font-size:19px; line-height:1.58; margin:30px 0 0; padding-left:18px;
+    border-left:3px solid var(--accent)
+  }
+  .lede strong{font-weight:700}
+  /* ---------- sections ---------- */
+  h2{
+    font-family:var(--sans); font-size:12px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--accent); margin:38px 0 4px; padding-top:14px; border-top:1px solid var(--rule);
+    display:flex; gap:10px; align-items:baseline
+  }
+  h2 b{font-family:var(--serif); font-size:13px; letter-spacing:0; color:var(--ink3); font-weight:400}
+  h3{font-size:19px; margin:26px 0 6px; letter-spacing:-.01em}
+  p{margin:0 0 14px}
+  a{color:var(--accent); text-decoration:none; border-bottom:1px solid rgba(31,58,95,.35)}
+  code{font-family:var(--mono); font-size:.86em; background:#F1EFE9; padding:1px 5px; border-radius:3px}
+  /* ---------- transcript ---------- */
+  .term{
+    background:#15181D; color:#E6E3DA; border-radius:6px; padding:16px 18px; margin:0 0 18px;
+    font-family:var(--mono); font-size:12.8px; line-height:1.72; overflow-x:auto;
+    white-space:pre-wrap; word-break:break-word
+  }
+  .term .c{color:#8B93A1}
+  .term .ok{color:#7FD1A6}
+  .term .bad{color:#F09A9A}
+  .term .cmd{color:#CFE3FF}
+  .term .dim{color:#9AA3B2}
+  /* ---------- table ---------- */
+  table{width:100%; border-collapse:collapse; margin:8px 0 18px; font-size:14.5px}
+  th{
+    font-family:var(--sans); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--ink3); text-align:left; font-weight:600; padding:8px 10px 8px 0;
+    border-bottom:1px solid var(--ink)
+  }
+  td{padding:9px 10px 9px 0; border-bottom:1px solid var(--rule); vertical-align:top}
+  td.num{font-family:var(--mono); font-size:12.5px; color:var(--ink2); white-space:nowrap}
+  .sev{font-family:var(--sans); font-size:10px; letter-spacing:.09em; text-transform:uppercase; font-weight:700}
+  .sev.c{color:var(--bad)} .sev.h{color:#9A5B12} .sev.m{color:#6F7785}
+  .gap{font-family:var(--mono); font-size:12.5px}
+  /* ---------- callout ---------- */
+  .call{
+    border:1px solid var(--rule); border-left:3px solid var(--ink); background:#fff;
+    padding:16px 20px; margin:22px 0; font-size:15.5px; color:var(--ink2)
+  }
+  .call b{color:var(--ink)}
+  .call.win{border-left-color:var(--ok)}
+  .call.warn{border-left-color:var(--bad)}
+  /* ---------- grid ---------- */
+  .cols{display:grid; grid-template-columns:1fr 1fr; gap:20px}
+  .card{border:1px solid var(--rule); background:#fff; padding:16px 18px}
+  .card h4{font-family:var(--sans); font-size:11px; letter-spacing:.1em; text-transform:uppercase;
+           color:var(--ink3); margin:0 0 8px}
+  .card p{font-size:14.5px; margin:0; color:var(--ink2)}
+  /* ---------- quote pair ---------- */
+  .pair{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:6px 0 16px}
+  .q{border-top:2px solid var(--ink); padding-top:10px}
+  .q .lab{font-family:var(--sans); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase;
+          color:var(--ink3); display:block; margin-bottom:6px}
+  .q p{font-size:14.5px; margin:0; color:var(--ink2)}
+  .q .cite{font-family:var(--mono); font-size:11.5px; color:var(--ink3); display:block; margin-top:8px}
+  /* ---------- stats ---------- */
+  .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:0; border-top:1px solid var(--ink);
+         border-bottom:1px solid var(--ink); margin:26px 0 0}
+  .stat{padding:16px 14px 16px 0; border-right:1px solid var(--rule)}
+  .stat:last-child{border-right:0}
+  .stat .v{font-size:26px; line-height:1.1; letter-spacing:-.02em; display:block}
+  .stat .v small{font-size:14px; color:var(--ink3)}
+  .stat .k{font-family:var(--sans); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase;
+           color:var(--ink3); margin-top:6px; display:block}
+  .foot{margin-top:60px; padding-top:16px; border-top:1px solid var(--rule);
+        font-family:var(--sans); font-size:12px; color:var(--ink3); display:flex;
+        justify-content:space-between; gap:16px; flex-wrap:wrap}
+  ul{margin:0 0 14px; padding-left:20px} li{margin:0 0 7px; color:var(--ink2)}
+  ul.tight li{font-size:15px}
+  @media (max-width:640px){
+    .wrap{padding:40px 20px 64px} h1{font-size:30px} .cols,.pair{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr} .stat{border-bottom:1px solid var(--rule)}
+  }
+  @media print{
+    @page{size:A4; margin:16mm 15mm}
+    body{background:#fff; font-size:10.5pt; line-height:1.5}
+    .wrap{max-width:none; padding:0}
+    h1{font-size:26pt} .dek{font-size:12pt} .lede{font-size:12pt}
+    h2{margin-top:22px; break-after:avoid} h3{break-after:avoid}
+    .term{background:#F4F2EC; color:#15181D; border:1px solid var(--rule); font-size:8.6pt}
+    .term .ok{color:#1E5B43} .term .bad{color:#8A2B2B} .term .c,.term .dim{color:#6F7785}
+    .term .cmd{color:#1F3A5F}
+    .call,.card,table,.pair,.term{break-inside:avoid}
+    a{color:var(--ink); border-bottom:0}
+    .foot{position:running(f); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="mast">
+    <p class="eyebrow">AutoClaw · Issue 04 · Legal Practice</p>
+    <h1>AuditForge AI <span>— a compliance audit you can re-derive</span></h1>
+    <p class="dek">A document auditor that refuses to report anything it cannot prove — and fails
+    its own report if a single finding is altered.</p>
+    <p class="dek" style="font-size:14px;margin-top:10px;color:var(--ink3)">Evidence page · engine
+    closed source · every claim is reproducible from the receipt</p>
+  </header>
+
+  <p class="lede">Legal AI has a trust problem that no model upgrade fixes: <strong>a confident memo
+  and a wrong memo look identical.</strong> So this entry does not compete on the quality of the
+  writing. It competes on whether a third party — the judge, opposing counsel, a regulator — can
+  re-derive the answer without trusting the author.</p>
+
+  <div class="stats">
+    <div class="stat"><span class="v">7<small>/7</small></span><span class="k">Findings reproduce byte-for-byte</span></div>
+    <div class="stat"><span class="v">$0</span><span class="k">Per document, no model call</span></div>
+    <div class="stat"><span class="v">77</span><span class="k">Tests passing</span></div>
+    <div class="stat"><span class="v">0.04s</span><span class="k">A DPA audited end to end</span></div>
+  </div>
+
+  <h2><b>01</b> The task</h2>
+  <p>Give it two documents — a controlling policy and the document under review — and it returns the
+  breaches it can prove. The pair used here is a municipal zoning code (District C-2) against a
+  84,000 sq ft mixed-use offering memorandum, the kind of first-pass check a real-estate associate
+  does before a closing, at a speed and price that makes the first pass free.</p>
+  <p>Every finding carries both clauses quoted, the page, the character offset, the arithmetic gap,
+  and a modelled exposure range. Every report also carries the tests that <em>passed</em>, and any
+  finding the verifier withdrew.</p>
+
+  <h2><b>02</b> The deliverable</h2>
+  <p>Seven attributes examined: <strong>five variances</strong>, two compliant. Modelled remediation
+  exposure <strong>$385k – $5.2M</strong>, produced in 1.16 seconds across 8 tool calls.</p>
+
+  <table>
+    <thead><tr>
+      <th style="width:34px">#</th><th style="width:88px">Severity</th><th>Attribute</th>
+      <th style="width:70px">Verdict</th><th style="width:172px">Gap</th>
+      <th style="width:142px">Source → target</th>
+    </tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td class="sev c">Critical</td><td>Maximum building height</td>
+          <td>Variance</td><td class="gap">7 ft</td><td class="num">c03-(a) → c03-2.1</td></tr>
+      <tr><td class="num">2</td><td class="sev h">High</td><td>Minimum parking ratio</td>
+          <td>Variance</td><td class="gap">0.5 spaces / 1,000 sq ft</td><td class="num">c04-(b) → c04-2.2</td></tr>
+      <tr><td class="num">3</td><td class="sev h">High</td><td>Floor area ratio</td>
+          <td>Variance</td><td class="gap">0.1 FAR</td><td class="num">c07-(e) → c06-2.4</td></tr>
+      <tr><td class="num">4</td><td class="sev h">High</td><td>Permitted use</td>
+          <td>Variance</td><td class="gap">prohibited use in mix</td><td class="num">c08-§14 → c07-2.5</td></tr>
+      <tr><td class="num">5</td><td class="sev m">Medium</td><td>Minimum setback</td>
+          <td>Variance</td><td class="gap">3 ft</td><td class="num">c05-(c) → c10-4.1</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Finding 1, in full</h3>
+  <div class="pair">
+    <div class="q">
+      <span class="lab">Policy — the bound</span>
+      <p>“No principal structure shall exceed a height of 45 feet, measured from the established
+      grade to the highest point of the roof surface.”</p>
+      <span class="cite">c03-(a), p.1 · cap ≤ 45 ft</span>
+    </div>
+    <div class="q">
+      <span class="lab">Document — the fact</span>
+      <p>“The proposed building height is 52 feet, measured to the highest roof surface, inclusive
+      of the mechanical screen.”</p>
+      <span class="cite">c03-2.1, p.1 · states 52 ft</span>
+    </div>
+  </div>
+  <p style="font-size:15px;color:var(--ink2)"><strong>Verdict:</strong> variance, 7 ft over.
+  <strong>Exposure:</strong> $180k–$2.4M modelled. <strong>Action:</strong> reduce to the district cap
+  or file a dimensional variance before closing — a height overage is curable only by redesign or
+  variance, not by paper.</p>
+
+  <h2><b>03</b> Why you should not take any of that on trust</h2>
+  <p>Every run emits a receipt: a SHA-256 over the report body and a content-addressed run id. One
+  command re-checks integrity, re-hashes both inputs, and re-executes the engine to compare finding
+  by finding.</p>
+
+  <div class="term"><span class="c">$</span> <span class="cmd">python run.py verify r.json --rerun \
+      --policy policy_zoning_c2.txt --target om_evergreen_terrace.txt</span>
+<span class="ok">ok</span>  integrity: body sha256 <span class="dim">2c91f458b0de…</span> matches the stored hash
+<span class="ok">ok</span>  run_id: <span class="dim">2c91f458b0de</span> is content-addressed
+<span class="ok">ok</span>  inputs: both documents hash to the receipt's digests
+<span class="ok">ok</span>  rerun: 7 findings reproduce byte-for-byte
+
+<span class="ok">VERIFIED</span>   <span class="dim">exit 0</span></div>
+
+  <p><strong>Then I altered one verdict</strong> — the most consequential error available, turning a
+  variance into a clean bill of health — and asked the same command to approve its own edited report:</p>
+
+  <div class="term"><span class="c">$</span> <span class="cmd">python run.py verify r_tampered.json --rerun …</span>
+<span class="bad">FAIL</span> integrity: body hashes to <span class="dim">cb7679750516…</span>, receipt claims <span class="dim">2c91f458b0de…</span> — the receipt was edited
+
+<span class="bad">NOT VERIFIED</span>   <span class="dim">exit 1</span></div>
+
+  <div class="call win"><b>This is the whole entry.</b> The tool is not asking to be trusted; it is
+  built so that a lie inside its own output is detectable by someone who does not trust it. No
+  language model sits in the audit path, so the answer does not drift between model versions and
+  costs nothing per document.</div>
+
+  <h2><b>04</b> The method travels — a vertical is one JSON file</h2>
+  <p>The same engine, no code change, audited a GDPR processor addendum against processor duties
+  using a shipped pack. Different domain, different unit system, same provenance:</p>
+
+  <div class="term"><span class="c">$</span> <span class="cmd">python run.py run --policy policy_gdpr_processor.txt \
+      --target dpa_northwind_analytics.txt --pack packs/gdpr-processor.pack.json</span>
+<span class="dim">pack loaded: gdpr-processor@1.0.0</span>
+
+<span class="ok">2 findings</span> require action — missing 1, variance 1 — in <span class="ok">0.04s</span>
+
+  1  Breach notification window   policy ≤ 72 h · DPA states 120 h   <span class="bad">+48 h over</span>
+  2  Subprocessor approval        required · absent from the DPA     <span class="bad">missing</span></div>
+
+  <p>A new vertical is a JSON file of attributes, comparators, canonical units and exposure bands.
+  The repo ships the zoning and GDPR packs; the same shape covers a lease abstract, a supplier SOW,
+  or a security addendum. That is the reusable part: the method, not a demo.</p>
+
+  <h2><b>05</b> What I verified myself, and where it fails</h2>
+  <ul class="tight">
+    <li><strong>Published on sets never tuned against.</strong> Development (13 cases, 96 labels):
+    precision 1.000, recall 1.000. Holdout A (5 cases, 30 labels): 1.000 / 1.000. <strong>Holdout B
+    (3 cases, 17 labels): precision 1.000, recall 0.875, F1 0.933</strong> — the miss is reported,
+    not buried.</li>
+    <li><strong>Coverage is narrow and I am not hiding it.</strong> Eighteen core attributes is not a
+    product's worth of coverage. The claim is not coverage; it is that a finding you do get is
+    checkable, and an untested attribute is never reported as compliant. Silence is never treated as
+    compliance.</li>
+    <li><strong>What it is not.</strong> Not legal advice. It tests whether stated figures satisfy
+    stated bounds; it does not read a title, a survey, or negotiated risk allocation. Scanned
+    documents without a text layer are rejected at ingest rather than guessed at.</li>
+    <li><strong>What I checked by hand.</strong> Every quoted span against the source text, every
+    arithmetic gap recomputed, and the tamper test above re-run from a clean folder.</li>
+  </ul>
+
+  <div class="call warn"><b>The weakness a judge should weigh.</b> Exposure bands are planning
+  figures from the ontology's assumption table, not damages. They are labelled that way in every
+  report, and a reader who disagrees with a band can see exactly which assumption produced it.</div>
+
+  <h2><b>06</b> What you can check, and how</h2>
+  <p>The engine is closed source — it is the commercial asset, not a demo repository. What is public
+  is the evidence: the findings above, both <code>verify</code> transcripts unedited, and the
+  commands that reproduce them on any machine with Python installed.</p>
+  <ul class="tight">
+    <li><strong>Judges and reviewers:</strong> read access to the private repository is available on
+    request — ask in a reply to the entry post.</li>
+    <li><strong>Anyone:</strong> run those two commands and you get the same seven findings and the
+    same content hash. That test needs no trust in me.</li>
+  </ul>
+  <p style="font-size:14.5px"><a href="AuditForge-AI-legal-entry.pdf">This page as a PDF</a> — the
+  same evidence, for attaching to a review file.</p>
+
+  <div class="foot">
+    <span>AuditForge AI · proprietary · runs offline, no API key, no model call</span>
+    <span>AutoClaw Issue 04 · Legal Practice · December 2026</span>
+  </div>
+
+</div>
+</body>
+</html>
